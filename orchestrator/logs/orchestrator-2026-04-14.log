@@ -1,0 +1,5 @@
+2026-04-14 20:43:15,315 [INFO] [FileOps] Discovered 0 files from 4 patterns in /vercel/sandbox
+2026-04-14 20:43:21,550 [INFO] [FileOps] Discovered 0 files from 4 patterns in /vercel/sandbox
+2026-04-14 20:43:38,384 [INFO] [FileOps] Discovered 16 files from 4 patterns in /vercel/sandbox/campaign-agent
+2026-04-14 20:44:06,262 [INFO] [FileOps] Discovered 0 files from 4 patterns in /tmp/empty_test_dir
+2026-04-14 20:44:06,268 [WARNING] [SprintManager] No files discovered — nothing to process
